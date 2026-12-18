@@ -1,0 +1,13 @@
+services:
+  backend:
+    build: .
+    container_name: task_runner_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - DATA_DIR=/app/data
+      - TOKEN_TTL_SECONDS=3600
+      - MAX_WORKERS=4
+    restart: unless-stopped

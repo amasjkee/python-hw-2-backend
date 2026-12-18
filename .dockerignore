@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.git/
+.gitignore
+.venv/
+venv/
+data/
+downloaded_results/
+client.py
+requirements-client.txt
+README.md
